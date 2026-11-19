@@ -1,5 +1,125 @@
 [
   {
+    "id": "vastgoedlammers-e5de84390465",
+    "source": "vastgoedlammers",
+    "source_url": "https://vastgoedlammers.be/label/te-huur/",
+    "title": "Appartement met groot zongericht terras vlakbij station Viane-Moerbeke!",
+    "description": null,
+    "property_type": "house",
+    "price": null,
+    "address": null,
+    "postal_code": null,
+    "municipality": null,
+    "land_area": null,
+    "living_area": 180.0,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://vastgoedlammers.be/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-28-at-15.06.48-7-584x438.jpeg"
+    ],
+    "images_remote": [
+      "https://vastgoedlammers.be/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-28-at-15.06.48-7-584x438.jpeg"
+    ],
+    "images_local": [
+      "data/images/vastgoedlammers-e5de84390465/f2496b43592f6e8d.jpg"
+    ],
+    "images_cached_at": "2026-11-19T14:06:00.839814+00:00",
+    "features": [],
+    "first_seen": "2026-11-19T14:05:38.260831+00:00",
+    "last_seen": "2026-11-19T14:05:38.260832+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 5.0,
+      "summary": "Appartement met groot zongericht terras vlakbij station Viane-Moerbeke! in de Vlaamse Ardennen — overeenkoms­score 5.0/10. 0 voordelen, 0 aandachtspunten.",
+      "pros": [],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
+    "id": "dewaele_vlaamse_ardennen-c0418462a4f2",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9770-kruisem/huis/luxueuze-villa-in-het-groen-te-koop-in-kruisem-d8790-26221-259999",
+    "title": "Huis te koop Kruisem",
+    "description": null,
+    "property_type": "house",
+    "price": null,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": 86322.0,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F5a1174d8-47ef-4aa1-b595-6e5713f344b2%2F707fbbba-9f2a-48bd-b96d-c5a4dd7f9a19.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F5a1174d8-47ef-4aa1-b595-6e5713f344b2%2F707fbbba-9f2a-48bd-b96d-c5a4dd7f9a19.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-c0418462a4f2/d55ce85606ca0e8d.jpg"
+    ],
+    "images_cached_at": "2026-11-19T14:06:01.728823+00:00",
+    "features": [],
+    "first_seen": "2026-11-19T14:05:28.655412+00:00",
+    "last_seen": "2026-11-19T14:05:28.655417+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 6.0,
+      "summary": "Huis te koop Kruisem in de Vlaamse Ardennen — overeenkoms­score 6.0/10. 1 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Groot perceel van 86,322 m²"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "vastgoedlammers-46653d792af7",
     "source": "vastgoedlammers",
     "source_url": "https://vastgoedlammers.be/property/uniek-renovatieproject-op-idyllische-locatie-omringd-door-rust-en-natuur-2/",
