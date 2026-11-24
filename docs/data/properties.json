@@ -1,5 +1,129 @@
 [
   {
+    "id": "dewaele_vlaamse_ardennen-dd997eeb761d",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9700-mater/huis/charmante-ruime-woning-met-3-slaapkamers-op-rustige-locatie-d9700-26095-269767",
+    "title": "Huis te koop Mater",
+    "description": null,
+    "property_type": "house",
+    "price": 339000.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": 58270.0,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2Fdd2ae5e4-301c-4ec1-96f2-162e60d6631f%2Fimage3455099.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2Fdd2ae5e4-301c-4ec1-96f2-162e60d6631f%2Fimage3455099.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-dd997eeb761d/5aafee5972864b69.jpg"
+    ],
+    "images_cached_at": "2026-11-24T15:30:36.749437+00:00",
+    "features": [],
+    "first_seen": "2026-11-24T15:29:57.310719+00:00",
+    "last_seen": "2026-11-24T15:29:57.310726+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 6.5,
+      "summary": "Huis te koop Mater in de Vlaamse Ardennen — overeenkoms­score 6.5/10. 2 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 339,000) past binnen budget",
+        "Groot perceel van 58,270 m²"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
+    "id": "dewaele_vlaamse_ardennen-c7bd81d54b92",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9790-wortegem-petegem/huis/instapklaar-huis-met-3-slaapkamers-in-petegem-te-koop-d9700-26099-272052",
+    "title": "Huis te koop Wortegem-Petegem",
+    "description": null,
+    "property_type": "house",
+    "price": 375000.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": 7132.0,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F53f67a4b-c453-4ae6-a97a-480921b89cf1%2Feed5295b-5ca4-41dd-b8c5-9f04ab970612.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F53f67a4b-c453-4ae6-a97a-480921b89cf1%2Feed5295b-5ca4-41dd-b8c5-9f04ab970612.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-c7bd81d54b92/106316ee9ac92ee7.jpg"
+    ],
+    "images_cached_at": "2026-11-24T15:30:36.822339+00:00",
+    "features": [],
+    "first_seen": "2026-11-24T15:29:57.314222+00:00",
+    "last_seen": "2026-11-24T15:29:57.314226+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 6.5,
+      "summary": "Huis te koop Wortegem-Petegem in de Vlaamse Ardennen — overeenkoms­score 6.5/10. 2 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 375,000) past binnen budget",
+        "Groot perceel van 7,132 m²"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "vastgoedlammers-e5de84390465",
     "source": "vastgoedlammers",
     "source_url": "https://vastgoedlammers.be/label/te-huur/",
