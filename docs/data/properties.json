@@ -1,5 +1,67 @@
 [
   {
+    "id": "dewaele_vlaamse_ardennen-6990a8a1dad1",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9520-sint-lievens-houtem/huis/huis-met-3-slaapkamers-tuin-te-koop-in-sint-lievens-houtem-d9000-26349-271617",
+    "title": "Huis te koop Sint-Lievens-Houtem",
+    "description": null,
+    "property_type": "house",
+    "price": 395000.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": 5202.0,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F08c7c1ff-415d-487c-9faa-1c68f9911e4c%2F20d20e52-28d3-4c8d-bcfc-38ee2c461879.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F08c7c1ff-415d-487c-9faa-1c68f9911e4c%2F20d20e52-28d3-4c8d-bcfc-38ee2c461879.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-6990a8a1dad1/a24a7775068e7f86.jpg"
+    ],
+    "images_cached_at": "2026-11-29T13:57:23.438014+00:00",
+    "features": [],
+    "first_seen": "2026-11-29T13:56:48.275461+00:00",
+    "last_seen": "2026-11-29T13:56:48.275466+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 6.5,
+      "summary": "Huis te koop Sint-Lievens-Houtem in de Vlaamse Ardennen — overeenkoms­score 6.5/10. 2 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 395,000) past binnen budget",
+        "Groot perceel van 5,202 m²"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "dewaele_vlaamse_ardennen-dd997eeb761d",
     "source": "dewaele_vlaamse_ardennen",
     "source_url": "https://www.dewaele.com/nl/te-koop/9700-mater/huis/charmante-ruime-woning-met-3-slaapkamers-op-rustige-locatie-d9700-26095-269767",
