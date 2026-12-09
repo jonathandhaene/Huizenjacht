@@ -1,5 +1,67 @@
 [
   {
+    "id": "dewaele_vlaamse_ardennen-d751cecc89ef",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9890-dikkelvenne/huis/alleenstaande-woning-in-de-dorpskern-van-dikkelvenne-gavere-d9700-26101-268366",
+    "title": "Huis te koop Dikkelvenne",
+    "description": null,
+    "property_type": "house",
+    "price": 569000.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": 44414.0,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F5d872f28-f325-4b58-9642-aaf29cb94d59%2F4fdb7b12-911f-48f9-b03c-ce55df3e2ebb.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F5d872f28-f325-4b58-9642-aaf29cb94d59%2F4fdb7b12-911f-48f9-b03c-ce55df3e2ebb.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-d751cecc89ef/c4f54acedac92cc4.jpg"
+    ],
+    "images_cached_at": "2026-12-09T18:41:29.640771+00:00",
+    "features": [],
+    "first_seen": "2026-12-09T18:40:46.956193+00:00",
+    "last_seen": "2026-12-09T18:40:46.956200+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 6.5,
+      "summary": "Huis te koop Dikkelvenne in de Vlaamse Ardennen — overeenkoms­score 6.5/10. 2 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 569,000) past binnen budget",
+        "Groot perceel van 44,414 m²"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "dewaele_vlaamse_ardennen-986dbe5f921c",
     "source": "dewaele_vlaamse_ardennen",
     "source_url": "https://www.dewaele.com/nl/te-koop/9700-oudenaarde/huis/instapklare-bungalow-4-slpk-epc-d-met-z-o-gerichte-tuin-d9700-26100-272835",
