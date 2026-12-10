@@ -1,5 +1,127 @@
 [
   {
+    "id": "dewaele_vlaamse_ardennen-2d43210de833",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9420-ottergem/huis/instapklare-nieuwbouwwoning-met-garage-in-erpe-mere-d9000-26363-275554",
+    "title": "Huis te koop Ottergem",
+    "description": null,
+    "property_type": "house",
+    "price": 461680.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": null,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2Fb5ce37ae-45e2-48f4-a210-d004f539ed04%2F4e3f445d-03a9-469a-9507-1bea7af497d3.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2Fb5ce37ae-45e2-48f4-a210-d004f539ed04%2F4e3f445d-03a9-469a-9507-1bea7af497d3.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-2d43210de833/df7a2c04d65c7c65.jpg"
+    ],
+    "images_cached_at": "2026-12-10T20:33:13.982223+00:00",
+    "features": [],
+    "first_seen": "2026-12-10T20:32:07.979647+00:00",
+    "last_seen": "2026-12-10T20:32:07.979651+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 5.5,
+      "summary": "Huis te koop Ottergem in de Vlaamse Ardennen — overeenkoms­score 5.5/10. 1 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 461,680) past binnen budget"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
+    "id": "dewaele_vlaamse_ardennen-e3c69c1d7299",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9420-ottergem/huis/nieuwbouwwoning-aan-6-btw-met-ruime-leefruimte-in-erpe-mere-d9000-26362-270205",
+    "title": "Huis te koop Ottergem",
+    "description": null,
+    "property_type": "house",
+    "price": 457680.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": null,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F5a43938e-296d-4929-b6b3-aa027fcae3af%2Faf599f22-ff70-4c11-8646-5e0dd3c6e5b3.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_remote": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-property-pictures-02%2F5a43938e-296d-4929-b6b3-aa027fcae3af%2Faf599f22-ff70-4c11-8646-5e0dd3c6e5b3.jpg?auto=compress%2Cformat&w=440&h=291&fit=crop"
+    ],
+    "images_local": [
+      "data/images/dewaele_vlaamse_ardennen-e3c69c1d7299/1a282ec85590dcb8.jpg"
+    ],
+    "images_cached_at": "2026-12-10T20:33:14.075424+00:00",
+    "features": [],
+    "first_seen": "2026-12-10T20:32:07.981727+00:00",
+    "last_seen": "2026-12-10T20:32:07.981730+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 5.5,
+      "summary": "Huis te koop Ottergem in de Vlaamse Ardennen — overeenkoms­score 5.5/10. 1 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 457,680) past binnen budget"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "dewaele_vlaamse_ardennen-d751cecc89ef",
     "source": "dewaele_vlaamse_ardennen",
     "source_url": "https://www.dewaele.com/nl/te-koop/9890-dikkelvenne/huis/alleenstaande-woning-in-de-dorpskern-van-dikkelvenne-gavere-d9700-26101-268366",
