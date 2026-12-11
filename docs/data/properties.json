@@ -1,5 +1,62 @@
 [
   {
+    "id": "dewaele_vlaamse_ardennen-426a570644e5",
+    "source": "dewaele_vlaamse_ardennen",
+    "source_url": "https://www.dewaele.com/nl/te-koop/9420-ottergem/nieuwbouw/d9000-26368-nbw-82083",
+    "title": "Nieuwbouwproject te koop Ottergem",
+    "description": null,
+    "property_type": "house",
+    "price": 461680.0,
+    "address": "Bekijk meer foto's",
+    "postal_code": null,
+    "municipality": null,
+    "land_area": null,
+    "living_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://dewaele-cdn.glue.be/https%3A%2F%2Fs3.eu-central-1.amazonaws.com%2Fiam-project-pictures-02%2F7ce84fd4-4ba2-4170-a95f-6f1c909470a6%2Fd5da15a1-a15e-40fb-91ed-7be953e1f63a.jpg%3Fa?auto=compress%2Cformat&crop=focalpoint&dpr=2&fit=crop&fp-x=0.5&fp-y=0.5&h=291&q=80&w=440&s=bd0410261d87e5a914ac60b53e77f038"
+    ],
+    "images_remote": [],
+    "images_local": [],
+    "images_cached_at": null,
+    "features": [],
+    "first_seen": "2026-12-11T21:40:54.729639+00:00",
+    "last_seen": "2026-12-11T21:40:54.729643+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 5.5,
+      "summary": "Nieuwbouwproject te koop Ottergem in de Vlaamse Ardennen — overeenkoms­score 5.5/10. 1 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 461,680) past binnen budget"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "dewaele_vlaamse_ardennen-2d43210de833",
     "source": "dewaele_vlaamse_ardennen",
     "source_url": "https://www.dewaele.com/nl/te-koop/9420-ottergem/huis/instapklare-nieuwbouwwoning-met-garage-in-erpe-mere-d9000-26363-275554",
