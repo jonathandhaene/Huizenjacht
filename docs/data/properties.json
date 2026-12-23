@@ -1,5 +1,64 @@
 [
   {
+    "id": "vastgoedlammers-2540f68ac338",
+    "source": "vastgoedlammers",
+    "source_url": "https://vastgoedlammers.be/status/verkocht/",
+    "title": "Uniek renovatieproject op idyllische locatie omringd door rust en natuur!",
+    "description": null,
+    "property_type": "house",
+    "price": null,
+    "address": null,
+    "postal_code": null,
+    "municipality": null,
+    "land_area": null,
+    "living_area": 139.0,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://vastgoedlammers.be/wp-content/uploads/2026/11/DJI_20261022172944_0019_D-584x438.jpg"
+    ],
+    "images_remote": [
+      "https://vastgoedlammers.be/wp-content/uploads/2026/11/DJI_20261022172944_0019_D-584x438.jpg"
+    ],
+    "images_local": [
+      "data/images/vastgoedlammers-2540f68ac338/c3fb90f86b1762e3.jpg"
+    ],
+    "images_cached_at": "2026-12-23T11:59:16.398043+00:00",
+    "features": [],
+    "first_seen": "2026-12-23T11:58:56.274456+00:00",
+    "last_seen": "2026-12-23T11:58:56.274457+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 5.0,
+      "summary": "Uniek renovatieproject op idyllische locatie omringd door rust en natuur! in de Vlaamse Ardennen — overeenkoms­score 5.0/10. 0 voordelen, 0 aandachtspunten.",
+      "pros": [],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "dewaele_vlaamse_ardennen-10f5aef7be18",
     "source": "dewaele_vlaamse_ardennen",
     "source_url": "https://www.dewaele.com/nl/te-koop/9420-ottergem/huis/nieuwbouwwoning-aan-6-btw-met-ruime-leefruimte-in-erpe-mere-d9000-26368-nb-01-275885",
