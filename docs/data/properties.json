@@ -1,5 +1,66 @@
 [
   {
+    "id": "vastgoedlammers-3d5ef16b3396",
+    "source": "vastgoedlammers",
+    "source_url": "https://vastgoedlammers.be/label/nieuwe-prijs/",
+    "title": "Leuk gelijkvloers appartement met zuidgericht tuintje aan de Gavers!",
+    "description": null,
+    "property_type": "house",
+    "price": 220000.0,
+    "address": null,
+    "postal_code": null,
+    "municipality": null,
+    "land_area": null,
+    "living_area": 198.0,
+    "bedrooms": null,
+    "bathrooms": null,
+    "images": [
+      "https://vastgoedlammers.be/wp-content/uploads/2026/10/image00049-1-584x438.jpeg"
+    ],
+    "images_remote": [
+      "https://vastgoedlammers.be/wp-content/uploads/2026/10/image00049-1-584x438.jpeg"
+    ],
+    "images_local": [
+      "data/images/vastgoedlammers-3d5ef16b3396/1187083a92bb5b92.jpg"
+    ],
+    "images_cached_at": "2026-12-24T12:05:48.066395+00:00",
+    "features": [],
+    "first_seen": "2026-12-24T12:05:34.194556+00:00",
+    "last_seen": "2026-12-24T12:05:34.194557+00:00",
+    "government_data": {
+      "zoning": null,
+      "agricultural_zone": null,
+      "nature_zone": null,
+      "building_permit_possible": null,
+      "animal_keeping_allowed": null,
+      "bnb_possible": null,
+      "flood_risk": null,
+      "heritage_protected": null,
+      "soil_contamination": null,
+      "erosion_risk": null,
+      "natura_2000": null,
+      "ven_zone": null,
+      "signa_watersensitive": null,
+      "risks": [],
+      "source_url": null,
+      "raw_notes": null
+    },
+    "ai_analysis": {
+      "score": 5.5,
+      "summary": "Leuk gelijkvloers appartement met zuidgericht tuintje aan de Gavers! in de Vlaamse Ardennen — overeenkoms­score 5.5/10. 1 voordelen, 0 aandachtspunten.",
+      "pros": [
+        "Prijs (€ 220,000) past binnen budget"
+      ],
+      "cons": [],
+      "recommendations": [
+        "Vraag het RUP-attest op bij de gemeente",
+        "Controleer stedenbouwkundige bestemming via www.omgevingsloket.be",
+        "Informeer bij de gemeente naar vergunning voor B&B / logies",
+        "Laat de bodem- en waterhuishouding onderzoeken als u vee wil houden"
+      ]
+    }
+  },
+  {
     "id": "vastgoedlammers-2540f68ac338",
     "source": "vastgoedlammers",
     "source_url": "https://vastgoedlammers.be/status/verkocht/",
